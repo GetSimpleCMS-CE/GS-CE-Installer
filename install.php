@@ -3,7 +3,7 @@
 /* **********
 * Plugin Name: gs-ce-installer
 * Description: Single file script to install or update GetSimpleCMS in 1 click.
-* Version: 2.6
+* Version: 2.7
 * Author: RisingIsland
 * Author URI: https://github.com/risingisland
 ********** */
@@ -30,7 +30,7 @@ if (session_status() === PHP_SESSION_NONE) {
 set_time_limit(0);
 ini_set('max_execution_time', 0);
 
-$installer_version = '2.6';
+$installer_version = '2.7';
 
 if (extension_loaded('xdebug')) {
 	ini_set('xdebug.max_nesting_level', 100000);
@@ -52,41 +52,41 @@ class Installer {
 		'Full' => [
 			'tree' => 'Get-Simple CMS CE v3.3.22',
 			'name' => 'New Installation',
-			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/tags/v3.3.22.zip',
+			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/tags/v3.3.23.zip',
 			'location' => 'admin/install.php',
 			'description' => 'Fresh installation of GetSimple CMS CE',
 			'badge' => '✨ New Install',
-			'version' => '3.3.22',
+			'version' => '3.3.23',
 			'type' => 'stable'
 		],
 		'FullBeta' => [
-			'tree' => 'Get-Simple CMS CE v3.3.23-beta',
+			'tree' => 'Get-Simple CMS CE v3.3.24-beta',
 			'name' => 'Install Current Beta',
 			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/heads/main.zip',
 			'location' => 'admin/install.php',
 			'description' => 'Latest development version (beta)',
 			'badge' => '🧪 Beta',
-			'version' => '3.3.23-beta',
+			'version' => '3.3.24-beta',
 			'type' => 'beta'
 		],
 		'Upgrade' => [
-			'tree' => 'Get-Simple CMS CE v3.3.22 Upgrade',
+			'tree' => 'Get-Simple CMS CE v3.3.23 Upgrade',
 			'name' => 'Upgrade Only',
-			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.22.zip',
+			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.zip',
 			'location' => 'admin/',
 			'description' => 'Upgrade existing installation (v3.3.16+ required)',
 			'badge' => '🔄 Upgrade',
-			'version' => '3.3.22',
+			'version' => '3.3.23',
 			'type' => 'upgrade'
 		],
 		'UpgradeBeta' => [
-			'tree' => 'Get-Simple CMS CE v3.3.23-beta Upgrade',
+			'tree' => 'Get-Simple CMS CE v3.3.24-beta Upgrade',
 			'name' => 'Upgrade to Current Beta',
 			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/main.zip',
 			'location' => 'admin/',
 			'description' => 'Upgrade to latest development version (beta)',
 			'badge' => '🧪 Beta Upgrade',
-			'version' => '3.3.23-beta',
+			'version' => '3.3.24-beta',
 			'type' => 'upgrade-beta'
 		]
 	];
@@ -558,6 +558,12 @@ class Installer {
 
 		return $mod_rewrite ? '<span class="badge success">✓ Enabled</span>' :
 			'<span class="badge warning">⚠ Not detected (optional for FancyURLs)</span>';
+	}
+	
+	public static function checkSqlite3() {
+		return extension_loaded('sqlite3') ?
+			'<span class="badge success">✓ Enabled</span>' :
+			'<span class="badge warning">⚠ Not enabled (required for some plugins and features.)</span>';
 	}
 
 	public static function getInstallType() {
@@ -1496,6 +1502,10 @@ $options_count = count(Installer::getAvailableOptions());
 										'<span class="badge success">✓ Enabled</span>' :
 										'<span class="badge error">✗ Disabled</span>'; ?>
 								</td>
+							</tr>
+							<tr>
+								<td>SQLite3 Extension</td>
+								<td><?php echo Installer::checkSqlite3(); ?></td>
 							</tr>
 						</tbody>
 					</table>
