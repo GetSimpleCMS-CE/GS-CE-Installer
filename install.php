@@ -50,7 +50,7 @@ header('Content-Type: text/html; charset=utf-8');
 class Installer {
 	public static $packageInfo = [
 		'Full' => [
-			'tree' => 'Get-Simple CMS CE v3.3.22',
+			'tree' => 'Get-Simple CMS CE v3.3.23',
 			'name' => 'New Installation',
 			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/tags/v3.3.23.zip',
 			'location' => 'admin/install.php',
