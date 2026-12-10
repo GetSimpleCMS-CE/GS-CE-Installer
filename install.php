@@ -52,7 +52,7 @@ class Installer {
 		'Full' => [
 			'tree' => 'Get-Simple CMS CE v3.3.23',
 			'name' => 'New Installation',
-			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/tags/v3.3.23.zip',
+			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/heads/3.3.23.zip',
 			'location' => 'admin/install.php',
 			'description' => 'Fresh installation of GetSimple CMS CE',
 			'badge' => '✨ New Install',
