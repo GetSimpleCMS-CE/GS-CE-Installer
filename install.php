@@ -70,7 +70,7 @@ class Installer {
 			'type' => 'beta'
 		],
 		'Upgrade' => [
-			'tree' => 'Get-Simple CMS CE v3.3.23 Upgrade',
+			'tree' => 'Get-Simple CMS CE v3.3.23.1 Upgrade',
 			'name' => 'Upgrade Only',
 			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.1.zip',
 			'location' => 'admin/',
