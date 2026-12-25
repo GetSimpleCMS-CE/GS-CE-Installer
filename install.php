@@ -50,13 +50,13 @@ header('Content-Type: text/html; charset=utf-8');
 class Installer {
 	public static $packageInfo = [
 		'Full' => [
-			'tree' => 'Get-Simple CMS CE v3.3.23.1',
+			'tree' => 'Get-Simple CMS CE v3.3.23.2',
 			'name' => 'New Installation',
-			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/heads/3.3.23.1.zip',
+			'link' => 'https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/archive/refs/heads/3.3.23.2.zip',
 			'location' => 'admin/install.php',
 			'description' => 'Fresh installation of GetSimple CMS CE',
 			'badge' => '✨ New Install',
-			'version' => '3.3.23.1',
+			'version' => '3.3.23.2',
 			'type' => 'stable'
 		],
 		'FullBeta' => [
@@ -70,13 +70,13 @@ class Installer {
 			'type' => 'beta'
 		],
 		'Upgrade' => [
-			'tree' => 'Get-Simple CMS CE v3.3.23.1 Upgrade',
+			'tree' => 'Get-Simple CMS CE v3.3.23.2 Upgrade',
 			'name' => 'Upgrade Only',
-			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.1.zip',
+			'link' => 'https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE/archive/refs/heads/3.3.23.2.zip',
 			'location' => 'admin/',
 			'description' => 'Upgrade existing installation (v3.3.16+ required)',
 			'badge' => '🔄 Upgrade',
-			'version' => '3.3.23.1',
+			'version' => '3.3.23.2',
 			'type' => 'upgrade'
 		],
 		'UpgradeBeta' => [
